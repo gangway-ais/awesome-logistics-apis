@@ -27,6 +27,7 @@ A curated list of APIs for logistics, shipping, freight, and supply chain manage
 |-----|-------------|-----------|------|
 | **⭐ FreightPulse** | Real-time port congestion, freight rates, disruptions & carrier data for 200+ ports. Unified logistics intelligence API. | ✅ 100 calls/mo | [freightpulsehq.com](https://freightpulsehq.com) |
 | **MarineTraffic** | AIS vessel tracking, port calls, and vessel details. The gold standard for maritime positioning data. | Limited | [marinetraffic.com/en/ais-api-services](https://www.marinetraffic.com/en/ais-api-services) |
+| **Gangway AIS** | Port calls, arrivals and departures, waiting times at anchor and live vessel positions from AIS, as JSON, GeoJSON or CSV. | No | [gangwayais.com/docs](https://gangwayais.com/docs/) |
 | **Portcast** | AI-powered predictive port arrival times and container tracking. | No | [portcast.io](https://portcast.io) |
 | **Sinay** | Port congestion analytics, vessel wait times, and environmental data. | No | [sinay.ai](https://sinay.ai) |
 | **UN/LOCODE** | United Nations port and location codes database. | ✅ Free | [unece.org/trade/cefact/unlocode](https://unece.org/trade/cefact/unlocode-code-list-country-and-territory) |
